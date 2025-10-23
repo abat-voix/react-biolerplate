@@ -16,20 +16,26 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "new:component": "hygen new component",
+    "new:page": "hygen new page",
+    "new:model": "hygen new model"
   },
   "dependencies": {
+    "axios": "^1.12.2",
     "clsx": "^2.1.1",
     "framer-motion": "^12.23.24",
+    "js-cookie": "^3.0.5",
     "lodash": "^4.17.21",
     "lucide-react": "^0.546.0",
+    "qs": "^6.14.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-hook-form": "^7.62.0",
     "react-router-dom": "^6.28.0",
     "recharts": "^3.3.0",
-    "zustand": "^5.0.8",
-    "zod": "^4.0.17"
+    "zod": "^4.0.17",
+    "zustand": "^5.0.8"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^4.19.0",
@@ -38,8 +44,10 @@
     "@storybook/nextjs-vite": "^9.1.2",
     "@storybook/react": "^9.1.2",
     "@tailwindcss/postcss": "^4.1.12",
+    "@types/js-cookie": "^3.0.6",
     "@types/lodash": "^4.17.20",
     "@types/node": "^24.3.0",
+    "@types/qs": "^6.14.0",
     "@types/react": "^18.0.37",
     "@types/react-dom": "^18.0.11",
     "@vitejs/plugin-react": "^4.7.0",
@@ -52,6 +60,7 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.20",
     "eslint-plugin-storybook": "^9.1.2",
+    "i": "^0.3.7",
     "knip": "^5.62.0",
     "postcss": "^8.5.6",
     "postcss-load-config": "^6.0.1",
@@ -59,6 +68,7 @@
     "typescript": "^5.8.3",
     "vite": "^5.4.0",
     "vitest": "^3.2.4",
-    "vitest-browser-react": "^1.0.1"
+    "vitest-browser-react": "^1.0.1",
+    "hygen": "^6.2.11"
   }
 }

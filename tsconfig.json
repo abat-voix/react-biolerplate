@@ -1,11 +1,12 @@
 /* eslint-disable jsonc/sort-keys */
+/* eslint-disable jsonc/sort-keys */
 {
   "compilerOptions": {
     // ======================================================================
     // Language & Environment
     // Defines JavaScript version and runtime environment
     // ======================================================================
-    "target": "ES2017",
+    "target": "ES2020",
     "module": "esnext",
     "lib": ["dom", "dom.iterable", "esnext"],
     "moduleResolution": "bundler",
@@ -59,20 +60,26 @@
     "baseUrl": ".",
     "paths": {
       "@/*": ["./src/*"],
+      "@/pages/*": ["./src/pages/*"],
+      "@/components/*": ["./src/components/*"],
+      "@/hooks/*": ["./src/hooks/*"],
+      "@/utils/*": ["./src/utils/*"],
+      "@/types/*": ["./src/types/*"],
       "@/public/*": ["./public/*"]
     },
 
     // ======================================================================
-    // Next.js Project Configuration
-    // Controls settings specific to Next.js framework
+    // React & JSX Configuration
     // ======================================================================
-    "jsx": "preserve", // Preserve JSX for Next.js transformation
-    "incremental": true, // Enable faster incremental builds
-    "noEmit": true, // Skip emitting files (Next.js handles this)
-    "plugins": [{ "name": "next" }] // Enable Next.js TypeScript plugin
+    "jsx": "react-jsx",
+    "incremental": true,
+    "noEmit": true
   },
 
-  // Files to include/exclude from the project
-  "exclude": ["node_modules", "**/*.spec.ts", "**/*.e2e.ts"],
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "**/*.mts"]
+  "exclude": ["node_modules", "**/*.spec.ts", "**/*.spec.tsx", "**/*.e2e.ts", "dist"],
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.mts"
+  ]
 }
